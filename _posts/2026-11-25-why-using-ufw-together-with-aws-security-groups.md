@@ -59,14 +59,14 @@ If someone accidentally modifies one firewall, the other can still enforce its r
 
 ## II. Is there any disadvantage?
 
-Yes, a few:
+Yes, there are a few disadvantages:
 
 - More configuration to maintain.
 - Troubleshooting connectivity becomes slightly harder.
 - Firewall rules can become inconsistent.
 - Docker networking can bypass or interact unexpectedly with UFW rules.
 
-## 3. Best Practices
+## III. Best Practices
 
 For a production EC2 server, I recommend:
 
