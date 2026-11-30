@@ -12,7 +12,7 @@ title                    : "About Me"
 title_separator          : "-"
 name                     : &name "Sisay Adugna Chala"
 description              : &description "personal description"
-url                      : https://sisayie.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://www.sisayac.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sisayie/sisayie.github.io"
 
@@ -31,7 +31,7 @@ author:
   #email            : "none@example.org" 
 
   # Academic websites
-  arxiv            : # URL - Update with the correct link to your profile
+  arxiv            : "https://arxiv.org/search/cs?query=Sisay+chala&searchtype=all" # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.de/citations?user=AhwEye4AAAAJ"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-2339-5394"
@@ -236,7 +236,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       comments: true
       share: true
@@ -247,7 +247,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
   # _teaching
   - scope:
       path: ""

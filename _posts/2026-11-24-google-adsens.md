@@ -16,7 +16,7 @@ Free service
 
 ### Step 1: Create a Google Analytics account
 
-1. Go to [Google Analytics](<https://analytics.google.com/?utm_source=chatgpt.com>).
+1. Go to [Google Analytics](<https://analytics.google.com>).
 2. Sign in with your Google account.
 3. Create an account for your website.
 4. Create a GA4 property.
@@ -84,7 +84,7 @@ Requires Google approval
 
 ### Step 1: Register your website
 
-1. Visit [Google AdSense](<https://www.google.com/adsense/?utm_source=chatgpt.com>).
+1. Visit [Google AdSense](<https://www.google.com/adsense/>).
 2. Sign in using your Google account.
 3. Add your website URL.
 4. Complete the registration process.
@@ -176,7 +176,7 @@ GitHub
 
 +1
 
-You can also consult the [AcademicPages Google Analytics guide](<https://github.com/academicpages/academicpages.github.io/wiki/Adding-Google-Analytics?utm_source=chatgpt.com>).
+You can also consult the [AcademicPages Google Analytics guide](<https://github.com/academicpages/academicpages.github.io/wiki/Adding-Google-Analytics>).
 
 ## 4. Important considerations for a website hosted in Germany
 
@@ -188,7 +188,7 @@ Since your website may receive visitors from Germany and other EU countries, pay
   Google AdSense Help
   +1
 
-You can find Google's information here: [Google AdSense EU consent requirements](<https://support.google.com/adsense/answer/13554116?utm_source=chatgpt.com>).
+You can find Google's information here: [Google AdSense EU consent requirements](<https://support.google.com/adsense/answer/13554116>).
 
 ## 5. Recommended GitHub repository structure
 
