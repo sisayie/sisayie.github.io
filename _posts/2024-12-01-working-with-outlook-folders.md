@@ -1,5 +1,6 @@
 ---
 title: 'Automating Folder Management in outlook'
+author: Dr. Sisay Adugna Chala
 date: 2024-12-01
 permalink: /posts/2024/12/Automating-Folder-Management-in-outlook/
 tags:

@@ -1,7 +1,11 @@
 ---
 title: 'Creating a Virtual Environment in Python'
+author: Dr. Sisay Adugna Chala
 date: 2024-12-06
 permalink: /posts/2024/12/creating-virtual-environment-python/
+categories: 
+  - Development
+  - Python
 tags:
   - Python
   - virtual environment

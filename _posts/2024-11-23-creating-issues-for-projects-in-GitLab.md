@@ -1,7 +1,11 @@
 ---
 title: 'Creating Issues for Projects in GitLab'
+author: Dr. Sisay Adugna Chala
 date: 2024-11-23
 permalink: /posts/2024/11/creating-issues-for-projects-in-GitLab/
+categories: 
+  - CI/CD
+  - Development
 tags:
   - GitLab
   - Issue

@@ -1,7 +1,11 @@
 ---
 title: 'Step-by-step guide to Developing a Simple Flask Application that Generates QR Codes'
+author: Dr. Sisay Adugna Chala
 date: 2025-02-28
 permalink: /posts/2025/02/Generates-QR-Codes/
+categories: 
+  - Development
+  - Python
 tags:
   - QR Codes
   - Python

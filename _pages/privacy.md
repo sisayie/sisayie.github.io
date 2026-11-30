@@ -123,11 +123,10 @@ Right to data portability
 Right to object to certain processing
 Right to withdraw consent at any time
 
-<!-- You also have the right to lodge a complaint with the competent data protection supervisory authority.
+You also have the right to lodge a complaint with the competent data protection supervisory authority.
 
 To exercise your rights, please contact:
-
-[Your contact email] -->
+contact@sisayac.com
 
 ## 9. Changes to This Privacy Policy
 

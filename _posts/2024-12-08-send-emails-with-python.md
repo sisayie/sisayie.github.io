@@ -1,7 +1,11 @@
 ---
 title: 'Send Emails with Python: Customizing Sender Email'
+author: Dr. Sisay Adugna Chala
 date: 2024-12-08
 permalink: /posts/2024/12/send-emails-with-python/
+categories: 
+  - Developpment
+  - Python
 tags:
   - Python
   - sending email

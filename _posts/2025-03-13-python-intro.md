@@ -5,6 +5,8 @@ author: Dr. Sisay Adugna Chala
 keywords: 
 date: 2025-03-13
 permalink: /posts/2025/03/introduction-python-programming/
+categories: 
+  - Python
 tags:
   - python for absolute beginner
   - beginner

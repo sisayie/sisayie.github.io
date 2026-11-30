@@ -4,6 +4,9 @@ author: Dr. Sisay Adugna Chala
 keywords: 
 date: 2025-03-26
 permalink: /posts/2025/03/voice-controlled-image-generation/
+categories: 
+  - AI
+  - Python
 tags:
   - voice controlled image generation
   - generative AI

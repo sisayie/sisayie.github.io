@@ -28,11 +28,11 @@ author:
   #location         : "Earth"
   #employer         : "Fraunhofer FIT and RWTH Aachen"
   #uri              : # URL
-  #email            : "none@example.org" 
+  email            : "contact@sisayac.com" 
 
   # Academic websites
-  arxiv            : "https://arxiv.org/search/cs?query=Sisay+chala&searchtype=all" # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.de/citations?user=AhwEye4AAAAJ"
+  arxiv            : "https://arxiv.org/search/cs?query=Sisay+chala&searchtype=all" # URL - Update with the correct link to your profile
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-2339-5394"
   #semantic         : # URL
