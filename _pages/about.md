@@ -47,6 +47,6 @@ Your awards and academic achievements.
 ### Skills and Expertise
 Your technical and professional skills. -->
 
-### Download My CV (PDF)
+### Interested to know more about me? Click the link below to see my CV (PDF)
 
 [CV in English](/files/CV.pdf){:target="_blank"} | [CV in German](/files/CV_DE.pdf){:target="_blank"}
