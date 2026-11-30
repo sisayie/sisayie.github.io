@@ -29,4 +29,24 @@ My research interests include human-AI collaboration, machine translation, data 
   - Development Bi-directional job matching using unsupervised feature learning
 
   [//]: # Leadership (ICT director at Haramaya University and Smart Data Team Leader at Fraunhofer FIT)
-  
+<!--   
+## Curriculum Vitae
+
+### Education
+Your academic qualifications.
+
+### Professional Experience
+Your professional appointments and experience.
+
+### Research Experience
+Your research activities and contributions.
+
+### Awards and Scholarships
+Your awards and academic achievements.
+
+### Skills and Expertise
+Your technical and professional skills. -->
+
+### Download My CV (PDF)
+
+[CV in English](/files/CV.pdf){:target="_blank"} | [CV in German](/files/CV_DE.pdf){:target="_blank"}
