@@ -1,0 +1,18 @@
+/* Keep the navigation menu visible */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+}
+
+/* Ensure the navigation remains above page content */
+.masthead__inner-wrap {
+  position: relative;
+  z-index: 1000;
+}
+
+/* Avoid content overlapping the menu */
+#main {
+  position: relative;
+}
