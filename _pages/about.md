@@ -45,8 +45,11 @@ Your research activities and contributions.
 Your awards and academic achievements.
 
 ### Skills and Expertise
-Your technical and professional skills. -->
+Your technical and professional skills. 
 
-### Interested to know more about me? Click the link below to see my CV (PDF)
+https://ieeexplore.ieee.org/author/37085848173
+-->
 
-[CV in English](/files/CV.pdf){:target="_blank"} | [CV in German](/files/CV_DE.pdf){:target="_blank"}
+### Interested to know more about me? Click the link below to see my CV
+
+[CV in English](/cv/){:target="_blank"} | [CV in German (PDF)](/files/CV_DE.pdf){:target="_blank"}
