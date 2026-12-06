@@ -49,11 +49,11 @@ kubectl create deployment myapp \
 
 Let's understand what's happening here:
 
-`create deployment myapp`: Creates a Deployment configuration.
-`--image=myapp:latest`: Specifies the container image.
-`--dry-run=client`: Generates the configuration without creating the resource in the cluster.
-`-o yaml`: Outputs the configuration in YAML format.
-`> deployment.yaml`: Saves the output to a file.
+- `create deployment myapp`: Creates a Deployment configuration.
+- `--image=myapp:latest`: Specifies the container image.
+- `--dry-run=client`: Generates the configuration without creating the resource in the cluster.
+- `-o yaml`: Outputs the configuration in YAML format.
+- `> deployment.yaml`: Saves the output to a file.
 
 You now have an initial Kubernetes Deployment manifest. Here the the magic word is `--dry-run` that runs the command without actually making changes in the system and creates the manifest file.
 
@@ -115,7 +115,7 @@ You don't necessarily need to write a Service manifest manually.
 
 You can generate one using kubectl.
 
-**Generate a Service YAML File&&
+**Generate a Service YAML File**
 
 Assuming you already have a Deployment named myapp, run:
 
@@ -132,12 +132,12 @@ This generates a Service manifest.
 
 Here is what the parameters mean:
 
-`expose deployment myapp`: Creates a Service for the existing Deployment's pod selector.
-`--name`: Defines the Service name.
-`--port`: Specifies the port exposed by the Service.
-`--target-port`: Specifies the port on which the application listens inside the container.
-`--type=ClusterIP`: Makes the Service accessible within the Kubernetes cluster.
-`--dry-run=client -o yaml`: Generates YAML without creating the resource.
+- `expose deployment myapp`: Creates a Service for the existing Deployment's pod selector.
+- `--name`: Defines the Service name.
+- `--port`: Specifies the port exposed by the Service.
+- `--target-port`: Specifies the port on which the application listens inside the container.
+- `--type=ClusterIP`: Makes the Service accessible within the Kubernetes cluster.
+- `--dry-run=client -o yaml`: Generates YAML without creating the resource.
 
 You can inspect the resulting services.yaml and deploy it using:
 
