@@ -1,6 +1,8 @@
 ---
 title: "7 Practical DevOps Tips"
 author: Dr. Sisay Adugna Chala
+header:
+  teaser: "images/DevOps-Teaser.jpg"
 date: 2026-12-06
 permalink: /devops-automation-tips/
 excerpt: "Practical tips for automating Kubernetes manifests, Dockerfiles, Docker Compose, and CI/CD pipelines."
