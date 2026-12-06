@@ -1,5 +1,5 @@
 ---
-title: "7 Practical DevOps Tips: Automate Dockerfiles and Kubernetes"
+title: "7 Practical DevOps Tips"
 author: Dr. Sisay Adugna Chala
 date: 2026-12-06
 permalink: /devops-automation-tips/
