@@ -1,5 +1,6 @@
 ---
 title: "7 Practical DevOps Tips: Automate Dockerfiles and Kubernetes"
+author: Dr. Sisay Adugna Chala
 date: 2026-12-06
 permalink: /devops-automation-tips/
 excerpt: "Practical tips for automating Kubernetes manifests, Dockerfiles, Docker Compose, and CI/CD pipelines."
