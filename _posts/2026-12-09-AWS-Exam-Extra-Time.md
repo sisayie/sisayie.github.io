@@ -89,7 +89,7 @@ Here are the general steps:
 4. Wait for confirmation to make sure your accommodation request has been approved before scheduling your exam.
 5. Schedule your exam -- once approved, follow the scheduling instructions and verify that the additional time is reflected in your exam appointment.
 
-Always check the latest instructions on the official AWS Certification website, as the process and available options can change.
+Always check the latest instructions on the official AWS Certification website, as the process and available options can change. Want to see the screen walkthrough? Follow the the video linked below.
 
 [![Youtube Video](https://img.youtube.com/vi/aCf3oqW3gFc/0.jpg)](https://www.youtube.com/watch?v=aCf3oqW3gFc)
 
