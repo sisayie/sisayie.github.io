@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title:  "AWS Certification: How to Get 30 Extra Minutes for Non-Native English Speakers"
 author: Dr. Sisay Adugna Chala
 date: 2026-12-09
