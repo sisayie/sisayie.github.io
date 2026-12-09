@@ -105,7 +105,7 @@ Once approved, follow the scheduling instructions and verify that the additional
 
 Always check the latest instructions on the official AWS Certification website, as the process and available options can change.
 
-<!-- #TODO add youtube video link -->
+[![Youtube Video](https://img.youtube.com/vi/aCf3oqW3gFc/0.jpg)](https://www.youtube.com/watch?v=aCf3oqW3gFc)
 
 **Does Extra Time Mean an Easier Exam?**
 
