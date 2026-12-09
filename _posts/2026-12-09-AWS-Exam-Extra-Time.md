@@ -104,7 +104,8 @@ Make sure your accommodation request has been approved before scheduling your ex
 Once approved, follow the scheduling instructions and verify that the additional time is reflected in your exam appointment.
 
 Always check the latest instructions on the official AWS Certification website, as the process and available options can change.
-#TODO add youtube video link
+
+<!-- #TODO add youtube video link -->
 
 **Does Extra Time Mean an Easier Exam?**
 
@@ -133,9 +134,13 @@ Here are a few practical tips:
 Pay attention to keywords such as:
 
 MOST appropriate
+
 LEAST expensive
+
 MINIMUM operational effort
+
 HIGH availability
+
 COST optimization
 
 These words can completely change what the question is asking.
