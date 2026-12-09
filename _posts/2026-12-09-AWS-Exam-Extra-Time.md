@@ -83,25 +83,11 @@ The process is relatively straightforward.
 
 Here are the general steps:
 
-1. Log in to your AWS Certification account
-
-Visit the AWS Certification website and sign in to your account.
-
-2. Find the exam accommodation section
-
-Look for the accommodation or exam accommodations option in your certification account.
-
-3. Request the ESL accommodation
-
-Select the English as a Second Language accommodation, if available, and follow the instructions provided.
-
-4. Wait for confirmation
-
-Make sure your accommodation request has been approved before scheduling your exam.
-
-5. Schedule your exam
-
-Once approved, follow the scheduling instructions and verify that the additional time is reflected in your exam appointment.
+1.  Visit the AWS Certification website and sign in to your account.
+2. Look for the accommodation or exam accommodations option in your certification account.
+3. Request the  accommodation -- Select the English as a Second Language (ESL) accommodation, if available, and follow the instructions provided.
+4. Wait for confirmation to make sure your accommodation request has been approved before scheduling your exam.
+5. Schedule your exam -- once approved, follow the scheduling instructions and verify that the additional time is reflected in your exam appointment.
 
 Always check the latest instructions on the official AWS Certification website, as the process and available options can change.
 
