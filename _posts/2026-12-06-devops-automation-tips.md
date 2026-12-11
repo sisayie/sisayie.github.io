@@ -4,7 +4,7 @@ author: Dr. Sisay Adugna Chala
 header:
   teaser: "/images/DevOps-Teaser.jpg"
 date: 2026-12-06
-permalink: /devops-automation-tips/
+permalink: /posts/2026/12/devops-automation-tips/
 excerpt: "Practical tips for automating Kubernetes manifests, Dockerfiles, Docker Compose, and CI/CD pipelines."
 description: "Learn how to automate Kubernetes YAML generation, Dockerfile creation, Docker Compose configuration, and DevOps workflows using kubectl, Helm, and Docker Init."
 categories:

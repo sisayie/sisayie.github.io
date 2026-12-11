@@ -3,7 +3,7 @@ layout: single
 title:  "AWS Certification: How to Get 30 Extra Minutes for Non-Native English Speakers"
 author: Dr. Sisay Adugna Chala
 date: 2026-12-09
-permalink: /aws-exam-tips-30-minutes-extra/
+permalink: /posts/2026/12/aws-exam-tips-30-minutes-extra/
 excerpt: "30 Extra Minutes on AWS Certification Exams: A Small Advantage That Can Make a Big Difference for Non-Native English Speakers."
 description: "Taking an AWS certification exam in English when it's not your first language? Learn about the extra 30 minutes ESL Accommodation, eligibility, how to request it."
 header:
