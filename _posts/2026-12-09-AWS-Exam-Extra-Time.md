@@ -11,10 +11,10 @@ header:
 categories: 
   - Cloud
   - AWS
-  - Certification
 tags:
   - AWS
   - Cloud
+  - Certification
 ---
 
 
@@ -172,4 +172,4 @@ Good luck with your next AWS certification exam!
 
 ---
 
-Now that you have read the article till the end, did you find this blog post useful? Follow me for more on [LinkedIn](www.linkedin.com/in/sisayie) and drop me your comment.
+Now that you have read the article till the end, did you find this blog post useful? Follow me on [LinkedIn](www.linkedin.com/in/sisayie) for more useful tips and drop me your comment.
