@@ -3,7 +3,7 @@ title: "Why using UFW together with AWS Security Groups?"
 author: Dr. Sisay Adugna Chala
 seo_title: "AWS EC2 SSH Security: Combining UFW and Security Groups"
 description: "Understand the benefits of using multiple security features on your server such as combining UFW and AWS Security Groups"
-exerpt: "Understand the benefits of using multiple security features on your server"
+exerpt: "Understand the benefits of using multiple security features on your server such as combining UFW and AWS Security Groups"
 date: 2026-11-24
 permalink: /posts/2026/11/2026-11-25-why-using-ufw-together-with-aws-security-groups/
 categories: 
@@ -22,8 +22,8 @@ tags:
     - Cloud Infrastructure
 ---
 
-* TOC
-{:toc}
+<!-- * TOC
+{:toc} -->
 
 The main advantage of using UFW together with AWS Security Groups is an additional layer of security. If one layer is misconfigured or changed accidentally, the other can still protect your server.
 
