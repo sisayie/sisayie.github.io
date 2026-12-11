@@ -3,6 +3,8 @@ title: 'Step-by-step guide to Developing a Simple Flask Application that Generat
 author: Dr. Sisay Adugna Chala
 date: 2025-02-28
 permalink: /posts/2025/02/Generates-QR-Codes/
+exerpt: "QR codes have become an essential part of many digital interactions, offering an easy way to link offline and online worlds."
+description: "QR codes have become an essential part of many digital interactions, offering an easy way to link offline and online worlds."
 categories: 
   - Development
   - Python

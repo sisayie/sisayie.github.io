@@ -4,6 +4,8 @@ author: Dr. Sisay Adugna Chala
 keywords: 
 date: 2025-03-26
 permalink: /posts/2025/03/voice-controlled-image-generation/
+excerpt: "This article provides a process of implementing a low-cost system that can blend technology and imagination, transforming everyday moments into extraordinary memories."
+description: "This article provides a process of implementing a low-cost system that can blend technology and imagination, transforming everyday moments into extraordinary memories."
 categories: 
   - AI
   - Python

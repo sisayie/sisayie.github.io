@@ -3,6 +3,8 @@ title: 'Creating a Virtual Environment in Python'
 author: Dr. Sisay Adugna Chala
 date: 2024-12-06
 permalink: /posts/2024/12/creating-virtual-environment-python/
+excerpt: "In the world of Python development, managing dependencies effectively is crucial. One of the best ways to do this is by using virtual environments."
+description: "In the world of Python development, managing dependencies effectively is crucial. One of the best ways to do this is by using virtual environments."
 categories: 
   - Development
   - Python

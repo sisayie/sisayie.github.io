@@ -3,6 +3,8 @@ title: 'Creating Issues for Projects in GitLab'
 author: Dr. Sisay Adugna Chala
 date: 2024-11-23
 permalink: /posts/2024/11/creating-issues-for-projects-in-GitLab/
+excerpt: "Creating issues  en mass in GitLab (using the web interface) is sometimes tidious or may require unnecessary context switching."
+description: "Creating issues  en mass in GitLab (using the web interface) is sometimes tidious or may require unnecessary context switching."
 categories: 
   - CI/CD
   - Development

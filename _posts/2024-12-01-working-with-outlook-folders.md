@@ -3,6 +3,8 @@ title: 'Automating Folder Management in outlook'
 author: Dr. Sisay Adugna Chala
 date: 2024-12-01
 permalink: /posts/2024/12/Automating-Folder-Management-in-outlook/
+excerpt: "Folder management can be daunting, especially when you need to keep folders in multiple systems in sync. I have always been creating folders under subfolder in Inbox folder in outlook."
+description: "Folder management can be daunting, especially when you need to keep folders in multiple systems in sync. I have always been creating folders under subfolder in Inbox folder in outlook."
 tags:
   - Automation
   - Outlook

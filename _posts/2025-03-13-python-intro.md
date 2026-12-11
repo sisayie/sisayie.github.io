@@ -5,6 +5,8 @@ author: Dr. Sisay Adugna Chala
 keywords: 
 date: 2025-03-13
 permalink: /posts/2025/03/introduction-python-programming/
+excerpt: "Python is one of the most popular programming languages due to its readable syntax, versatility and large community."
+description: "Python is one of the most popular programming languages due to its readable syntax, versatility and large community."
 categories: 
   - Python
 tags:

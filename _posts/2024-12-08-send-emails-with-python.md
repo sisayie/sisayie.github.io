@@ -3,6 +3,8 @@ title: 'Send Emails with Python: Customizing Sender Email'
 author: Dr. Sisay Adugna Chala
 date: 2024-12-08
 permalink: /posts/2024/12/send-emails-with-python/
+excerpt: "Sending emails programmatically with Python is a powerful feature, especially when you need to customize the header or automate the email sending process"
+description: "Sending emails programmatically with Python is a powerful feature, especially when you need to customize the header or automate the email sending process"
 categories: 
   - Developpment
   - Python
