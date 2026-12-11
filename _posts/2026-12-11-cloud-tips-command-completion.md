@@ -2,10 +2,10 @@
 layout: single
 title:  "4 Tips to Supercharge Your Terminal by Enabling Tab completion"
 author: Dr. Sisay Adugna Chala
-date: 2026-12-011
+date: 2026-12-11
 permalink: /tips-tab-completion/
-excerpt: "Want to nhance your workflow when typing commands on the terminal? This article describes 4 tips on bash autocompletion that allows you to press the `TAB` key while typing a command to automatically complete commands, options, resource names, and other suggestions."
-description: "4 Tips to to enhance your workflow when typing commands on the terminal. This article describes bash autocompletion that allows you to press the `TAB` key while typing a command to automatically complete commands, options, resource names, and other suggestions."
+excerpt: "Want to enhance your productivity when typing commands on the terminal? This article describes 4 tips on bash autocompletion that allows you to press the `TAB` key while typing a command to automatically complete commands, options, resource names, and other suggestions."
+description: "4 Tips to to enhance your productivity when typing commands on the terminal. This article describes bash autocompletion that allows you to press the `TAB` key while typing a command to automatically complete commands, options, resource names, and other suggestions."
 header:
   teaser: /images/DevOps-Teaser.jpg
 categories: 
