@@ -5,7 +5,7 @@ seo_title: "AWS EC2 SSH Connection Timed Out? Recover Ubuntu Using EBS and chroo
 description: "Learn how to recover SSH access to an AWS EC2 Ubuntu instance after accidentally enabling UFW."
 excerpt: "Learn how to recover SSH access to an AWS EC2 Ubuntu instance after accidentally locking yourself out of SSH access."
 date: 2026-11-24
-permalink: /posts/2026/11/2026-11-24-recover-aws-ec2-ssh-access-ubuntu-ufw/
+permalink: /posts/2026/11/recover-aws-ec2-ssh-access-ubuntu-ufw/
 categories: 
   - AWS
   - Cloud

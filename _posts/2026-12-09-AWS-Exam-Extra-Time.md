@@ -91,7 +91,7 @@ Here are the general steps:
 
 Always check the latest instructions on the official AWS Certification website, as the process and available options can change. Want to see the screen walkthrough? Follow the the video linked below.
 
-[![Youtube Video](https://img.youtube.com/vi/aCf3oqW3gFc/0.jpg)](https://www.youtube.com/watch?v=aCf3oqW3gFc)
+[![Youtube Video](https://img.youtube.com/vi/aSE0AGTOAO4/0.jpg)](https://www.youtube.com/watch?v=aSE0AGTOAO4)
 
 **Does Extra Time Mean an Easier Exam?**
 
